@@ -1,0 +1,42 @@
+# ۱۴. نگهداری پروژه در GitHub
+
+## ساختار پیشنهادی
+```text
+html-css-learning-journey/
+├── README.md
+├── docs/
+├── exercises/
+├── examples/
+└── projects/
+```
+
+## دستورات پایه
+در ترمینال، داخل پوشه پروژه:
+```bash
+git init
+git add .
+git commit -m "Add initial HTML lessons"
+```
+سپس در GitHub یک repository خالی بساز و نشانی واقعی آن را به‌عنوان remote تنظیم کن:
+```bash
+git branch -M main
+git remote add origin https://github.com/USERNAME/REPOSITORY.git
+git push -u origin main
+```
+`USERNAME` و `REPOSITORY` را با مقادیر خودت جایگزین کن. اگر مخزن قبلاً remote دارد، اول بررسی کن:
+```bash
+git remote -v
+git status
+```
+
+## روند روزانه
+1. یک موضوع یاد بگیر.
+2. نمونه کد بساز و در مرورگر آزمایش کن.
+3. کد را با validator بررسی کن.
+4. توضیح و تمرین اضافه کن.
+5. `git add .`
+6. `git commit -m "Practice HTML forms"`
+7. `git push`
+
+## GitHub Pages
+GitHub Pages می‌تواند فایل‌های ایستای HTML/CSS/JavaScript را منتشر کند. فایل ورودی معمولاً `index.html` است. تنظیمات Pages را در بخش Settings مخزن بررسی کن. GitHub Pages جایگزین سرور backend یا پایگاه داده نیست.

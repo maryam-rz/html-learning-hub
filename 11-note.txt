@@ -1,0 +1,61 @@
+# ۱۱. عناصر جدید و گرافیک
+
+## details و summary
+```html
+<details>
+  <summary>HTML چیست؟</summary>
+  <p>HTML ساختار محتوای صفحه وب را تعریف می‌کند.</p>
+</details>
+```
+مرورگر یک بخش باز و بسته‌شونده بومی ایجاد می‌کند.
+
+## dialog
+```html
+<dialog open>
+  <p>این یک گفت‌وگو است.</p>
+  <form method="dialog">
+    <button>بستن</button>
+  </form>
+</dialog>
+```
+این نمونه با `open` نمایش داده می‌شود. برای باز و بسته کردن برنامه‌ای و مدیریت فوکوس، معمولاً JavaScript لازم است. گفت‌وگوهای مودال باید برای صفحه‌کلید و فناوری‌های کمکی درست مدیریت شوند.
+
+## popover
+```html
+<button popovertarget="help-panel">راهنما</button>
+<div id="help-panel" popover>
+  <p>این متن داخل یک popover است.</p>
+</div>
+```
+پشتیبانی و جزئیات ویژگی‌های جدید را در MDN و مرورگرهای هدف بررسی کن.
+
+## template
+```html
+<template id="card-template">
+  <article class="card">
+    <h2>عنوان کارت</h2>
+    <p>توضیح کارت</p>
+  </article>
+</template>
+```
+محتوای `template` تا وقتی با JavaScript استفاده نشود، معمولاً در صفحه رندر نمی‌شود.
+
+## SVG
+SVG برای گرافیک برداری است:
+```html
+<svg viewBox="0 0 100 100" role="img" aria-labelledby="circle-title">
+  <title id="circle-title">دایره آبی</title>
+  <circle cx="50" cy="50" r="40" fill="blue"></circle>
+</svg>
+```
+
+## Canvas
+```html
+<canvas id="chart" width="300" height="150">
+  نمودار نمونه؛ توضیح جایگزین برای مرورگرهایی که canvas را نمایش نمی‌دهند.
+</canvas>
+```
+Canvas به‌تنهایی چیزی رسم نمی‌کند؛ معمولاً JavaScript برای ترسیم نیاز است.
+
+## Web Components
+`custom elements`, `template`, `slot` و Shadow DOM بخشی از فناوری‌های Web Components هستند. آن‌ها موضوعات پیشرفته‌اند و به JavaScript و مفاهیم بیشتر نیاز دارند.

@@ -1,0 +1,37 @@
+# ۹. Metadata و اصول مقدماتی SEO
+
+Metadata اطلاعاتی درباره صفحه است و معمولاً داخل `head` قرار می‌گیرد.
+
+```html
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="آموزش ساده HTML به زبان فارسی.">
+  <meta name="author" content="نام نویسنده">
+  <title>آموزش HTML | سایت من</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="styles.css">
+</head>
+```
+
+## نکات
+- برای هر صفحه عنوان روشن و مخصوص همان صفحه بنویس.
+- توضیحات صفحه را طبیعی و دقیق بنویس.
+- از ترتیب عنوان‌ها برای ساختار واقعی محتوا استفاده کن.
+- متن لینک‌ها و alt تصاویر را توصیفی بنویس.
+- لینک‌های شکسته و محتوای تکراری را بررسی کن.
+- SEO فقط HTML نیست و رتبه جست‌وجو تضمین‌شدنی نیست.
+
+## Open Graph
+برای کنترل پیش‌نمایش برخی شبکه‌های اجتماعی:
+```html
+<meta property="og:title" content="آموزش HTML">
+<meta property="og:description" content="درس‌ها و تمرین‌های HTML">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://example.com/">
+<meta property="og:image" content="https://example.com/preview.jpg">
+```
+آدرس‌ها باید در پروژه واقعی با نشانی‌های واقعی و درست جایگزین شوند.
+
+## Canonical و robots
+`rel="canonical"` می‌تواند نسخه ترجیحی یک صفحه را مشخص کند و meta robots برخی دستورها را برای خزنده‌ها اعلام می‌کند. آن‌ها را تنها با درک اثرشان اضافه کن؛ تنظیم اشتباه ممکن است بر دیده‌شدن صفحه اثر منفی بگذارد.

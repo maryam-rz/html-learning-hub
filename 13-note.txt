@@ -1,0 +1,45 @@
+# ۱۳. ارتباط HTML، CSS و JavaScript
+
+## اتصال CSS
+در بخش `head`:
+```html
+<link rel="stylesheet" href="styles.css">
+```
+فایل `styles.css`:
+```css
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin: 2rem;
+}
+
+h1 {
+  color: rebeccapurple;
+}
+```
+
+## اتصال JavaScript
+```html
+<script src="app.js" defer></script>
+```
+فایل `app.js`:
+```javascript
+const button = document.querySelector("#hello-button");
+
+button.addEventListener("click", () => {
+  alert("سلام!");
+});
+```
+HTML:
+```html
+<button id="hello-button" type="button">سلام بگو</button>
+```
+
+## DOM
+DOM نمایش درخت‌مانند سند در مرورگر است. JavaScript می‌تواند عناصر را پیدا کند، محتوا را تغییر دهد و به رویدادها پاسخ بدهد.
+
+## نکته مهم
+- ساختار را در HTML بنویس.
+- ظاهر را تا حد ممکن در CSS نگه دار.
+- رفتار را در JavaScript قرار بده.
+- برای پروژه‌های واقعی، فایل‌ها را مرتب و نام‌گذاری را روشن نگه دار.

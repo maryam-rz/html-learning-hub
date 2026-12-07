@@ -1,0 +1,85 @@
+# ۶. فرم‌ها
+
+فرم‌ها اطلاعاتی را از کاربر دریافت می‌کنند. HTML می‌تواند ورودی‌های پایه را بررسی کند، اما اعتبارسنجی سمت مرورگر جای اعتبارسنجی امن سمت سرور را نمی‌گیرد.
+
+## فرم پایه
+```html
+<form action="/register" method="post">
+  <label for="name">نام:</label>
+  <input id="name" name="name" type="text" autocomplete="name" required>
+
+  <label for="email">ایمیل:</label>
+  <input id="email" name="email" type="email" autocomplete="email" required>
+
+  <button type="submit">ثبت‌نام</button>
+</form>
+```
+
+هر ورودی مهم باید برچسب مرتبط داشته باشد. `for` در `label` باید با `id` ورودی برابر باشد. ویژگی `name` نام داده‌ای است که هنگام ارسال فرم استفاده می‌شود.
+
+## انواع رایج input
+```html
+<input type="text">
+<input type="password">
+<input type="email">
+<input type="number" min="1" max="100">
+<input type="date">
+<input type="time">
+<input type="url">
+<input type="tel">
+<input type="search">
+<input type="checkbox">
+<input type="radio">
+<input type="file">
+<input type="color">
+<input type="range" min="0" max="10">
+<input type="hidden" name="token" value="example">
+```
+مقدار مخفی (`hidden`) محرمانه نیست؛ کاربر می‌تواند کد و مقدار آن را بررسی کند.
+
+## رادیو و چک‌باکس
+```html
+<fieldset>
+  <legend>روش تماس دلخواه</legend>
+  <label><input type="radio" name="contact" value="email"> ایمیل</label>
+  <label><input type="radio" name="contact" value="phone"> تلفن</label>
+</fieldset>
+
+<label>
+  <input type="checkbox" name="terms" required>
+  شرایط را می‌پذیرم
+</label>
+```
+برای گزینه‌های یک گروه رادیویی، `name` مشترک بگذار.
+
+## textarea و select
+```html
+<label for="message">پیام</label>
+<textarea id="message" name="message" rows="5"></textarea>
+
+<label for="level">سطح</label>
+<select id="level" name="level">
+  <option value="">انتخاب کن</option>
+  <option value="beginner">مبتدی</option>
+  <option value="intermediate">متوسط</option>
+</select>
+```
+
+## ویژگی‌های اعتبارسنجی
+- `required`: مقدار اجباری
+- `minlength`, `maxlength`: طول متن
+- `min`, `max`, `step`: محدوده و گام عددی
+- `pattern`: الگوی متن
+- `multiple`: امکان چند مقدار در ورودی‌های پشتیبانی‌شده
+- `accept`: انواع فایل پیشنهادی برای ورودی فایل؛ این ویژگی امنیت فایل را تضمین نمی‌کند.
+
+## GET و POST
+- `GET` معمولاً برای جست‌وجو و دریافت داده است؛ داده‌ها اغلب در URL دیده می‌شوند.
+- `POST` داده را در بدنه درخواست می‌فرستد، اما به‌تنهایی رمزگذاری یا امنیت ایجاد نمی‌کند. برای اطلاعات حساس از HTTPS و طراحی سمت سرور امن استفاده کن.
+
+## عناصر دیگر
+- `fieldset` و `legend`: گروه‌بندی کنترل‌ها
+- `datalist`: پیشنهادهای ورودی
+- `output`: نمایش نتیجه محاسبه
+- `progress`: پیشرفت یک کار
+- `meter`: مقدار در یک محدوده مشخص
