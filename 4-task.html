@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<a href="https://developer.mozilla.org/">مستندات MDN</a>
+<a href="about.html">درباره ما</a>
+<a href="#contact">رفتن به تماس</a>
+<a href="mailto:hello@example.com">ایمیل</a>
+<a href="tel:+10000000000">تماس تلفنی</a>
+<h1>Images</h1>
+<!-- 1 -->
+<img src="4-task-neccesary-contents/cat.jpg" alt="گربه‌ای که کنار پنجره نشسته" width="600">
+<!-- 2 -->
+ <figure>
+     <figcaption>نمای  زیبا</figcaption>
+  <img src="4-task-neccesary-contents/mountain.jpg" alt="کوه‌های پوشیده از برف">
+</figure>
+<!-- 3 -->
+ <picture>
+  <source media="(max-width: 600px)" srcset="4-task-neccesary-contents/small.jpg">
+  <img src="4-task-neccesary-contents/large.jpg" alt="نمای یک منظره">
+</picture>
+<!-- Audio -->
+<audio controls>
+  <source src="media/4-audio.mp3" type="audio/mpeg">
+  مرورگر شما از پخش صدا پشتیبانی نمی‌کند.
+  <!--  -->
+  <!-- Video -->
+   <video controls width="640" poster="4-task-neccesary-contents/poster.jpg">
+  <source src="media/4-video.mp4" type="video/mp4">
+  <track src="captions.fa.vtt" kind="captions" srclang="fa" label="فارسی">
+  مرورگر شما از پخش ویدیو پشتیبانی نمی‌کند.
+  <!-- Ifram -->
+   <iframe
+  src="https://example.com"
+  title="نمونه محتوای تعبیه‌شده"
+  loading="lazy">
+</iframe>
+</video>
+</audio>
+</body>
+</html>
