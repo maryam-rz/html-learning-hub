@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Form -->
+    <form action="/register" method="post">
+  <label for="name">نام:</label>
+  <input id="name" name="name" type="text" autocomplete="name" required>
+
+  <label for="email">ایمیل:</label>
+  <input id="email" name="email" type="email" autocomplete="email" required>
+
+  <button type="submit">ثبت‌نام</button>
+</form>
+<!-- Input Types -->
+ <input type="text">
+<input type="password">
+<input type="email">
+<input type="number" min="1" max="100">
+<input type="date">
+<input type="time">
+<input type="url">
+<input type="tel">
+<input type="search">
+<input type="checkbox">
+<input type="radio">
+<input type="file">
+<input type="color">
+<input type="range" min="0" max="10">
+<input type="hidden" name="token" value="example">
+<!-- fieldset -->
+ <fieldset>
+  <legend>روش تماس دلخواه</legend>
+  <label><input type="radio" name="contact" value="email"> ایمیل</label>
+  <label><input type="radio" name="contact" value="phone"> تلفن</label>
+</fieldset>
+
+<label>
+  <input type="checkbox" name="terms" required>
+  شرایط را می‌پذیرم
+</label>
+<!-- TextArea Select -->
+ <label for="message">پیام</label>
+<textarea id="message" name="message" rows="5"></textarea>
+
+<label for="level">سطح</label>
+<select id="level" name="level">
+  <option value="">انتخاب کن</option>
+  <option value="beginner">مبتدی</option>
+  <option value="intermediate">متوسط</option>
+</select>
+
+</body>
+</html>
