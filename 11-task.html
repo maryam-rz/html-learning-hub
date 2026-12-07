@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- details & summary -->
+     <details>
+  <summary>HTML چیست؟</summary>
+  <p>HTML ساختار محتوای صفحه وب را تعریف می‌کند.</p>
+</details>
+
+مرورگر یک بخش باز و بسته‌شونده بومی ایجاد می‌کند.
+
+
+<dialog open>
+  <p>این یک گفت‌وگو است.</p>
+  <form method="dialog">
+    <button>بستن</button>
+  </form>
+</dialog>
+
+این نمونه با `open` نمایش داده می‌شود. برای باز و بسته کردن برنامه‌ای و مدیریت فوکوس، معمولاً JavaScript لازم است. گفت‌وگوهای مودال باید برای صفحه‌کلید و فناوری‌های کمکی درست مدیریت شوند.
+
+
+<button popovertarget="help-panel">راهنما</button>
+<div id="help-panel" popover>
+  <p>این متن داخل یک popover است.</p>
+</div>
+
+<!-- Tamplate -->
+ <template id="card-template">
+  <article class="card">
+    <h2>عنوان کارت</h2>
+    <p>توضیح کارت</p>
+  </article>
+</template>
+<!-- Svg -->
+ <svg viewBox="0 0 100 100" role="img" aria-labelledby="circle-title">
+  <title id="circle-title">دایره آبی</title>
+  <circle cx="50" cy="50" r="40" fill="blue"></circle>
+</svg>
+<!-- Canvas -->
+ <canvas id="chart" width="300" height="150">
+  نمودار نمونه؛ توضیح جایگزین برای مرورگرهایی که canvas را نمایش نمی‌دهند.
+</canvas>
+</body>
+</html>
