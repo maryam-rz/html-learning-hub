@@ -1,8 +1,11 @@
 # Changelog
 
-## 1.0.0 — Learning hub starter
-- Added a responsive Ocean-inspired homepage.
-- Added a 12-section learning roadmap.
-- Added 16 guided practice tasks and note templates.
-- Added HTML examples, mini projects, and a portfolio starter.
-- Added contribution guidance and GitHub Pages workflow.
+Notable project changes are recorded here.
+
+## 1.0.0 — 2026-12-09
+
+- Created a responsive HTML learning dashboard.
+- Added twelve guided lessons.
+- Added twenty-four practice prompts and six mini projects.
+- Added reusable stylesheet, theme toggle, and mobile navigation.
+- Added GitHub Pages deployment workflow and contribution guide.

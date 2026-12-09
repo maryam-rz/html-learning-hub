@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10253b"/><stop offset="1" stop-color="#0b1220"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/><circle cx="990" cy="80" r="280" fill="#53d6c8" opacity=".08"/><circle cx="170" cy="580" r="250" fill="#8b9cff" opacity=".08"/>
+<rect x="100" y="110" width="1000" height="410" rx="28" fill="#111c2e" stroke="#304762" stroke-width="2"/>
+<rect x="145" y="155" width="64" height="64" rx="16" fill="#53d6c8"/><text x="177" y="197" font-family="monospace" font-size="25" text-anchor="middle" fill="#07131d">&lt;/&gt;</text>
+<text x="240" y="196" font-family="Arial,sans-serif" font-size="27" font-weight="bold" fill="#eef4ff">HTML LEARNING HUB</text>
+<text x="145" y="315" font-family="Arial,sans-serif" font-size="64" font-weight="bold" fill="#eef4ff">Learn. Practice. <tspan fill="#53d6c8">Build.</tspan></text>
+<text x="148" y="370" font-family="Arial,sans-serif" font-size="25" fill="#a4b2c8">A practical path from your first tag to finished pages.</text>
+<text x="148" y="455" font-family="monospace" font-size="18" fill="#53d6c8">12 LESSONS  ·  24 PRACTICE TASKS  ·  6 PROJECTS</text>
+</svg>

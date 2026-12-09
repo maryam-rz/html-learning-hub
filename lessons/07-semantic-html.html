@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Describe page regions with elements that communicate their purpose.">
+  <title>Semantic HTML — HTML Learning Hub</title>
+  <link rel="stylesheet" href="../assets/css/lesson.css">
+</head>
+<body>
+  <header class="lesson-header"><a href="../index.html">← HTML Learning Hub</a><span>LESSON / 07</span></header>
+  <main class="lesson-shell">
+    <p class="eyebrow">HTML CURRICULUM</p>
+    <h1>Semantic HTML</h1>
+    <p class="lead">Describe page regions with elements that communicate their purpose.</p>
+    <section><h2>Concept</h2><p>Semantic elements make the document structure clearer to browsers, assistive technologies, and developers. Use landmarks to organize the page.</p></section>
+    <section><h2>Example</h2><pre><code>&lt;header&gt;&lt;h1&gt;Learning Journal&lt;/h1&gt;&lt;/header&gt;
+&lt;nav aria-label="Main navigation"&gt;&lt;a href="#article"&gt;Article&lt;/a&gt;&lt;/nav&gt;
+&lt;main id="article"&gt;
+  &lt;article&gt;
+    &lt;h2&gt;Why semantics matter&lt;/h2&gt;
+    &lt;p&gt;Meaningful elements improve structure.&lt;/p&gt;
+  &lt;/article&gt;
+  &lt;aside&gt;&lt;h2&gt;Related topic&lt;/h2&gt;&lt;p&gt;Accessibility&lt;/p&gt;&lt;/aside&gt;
+&lt;/main&gt;
+&lt;footer&gt;&lt;p&gt;Learning project&lt;/p&gt;&lt;/footer&gt;</code></pre></section>
+    <section><h2>Try it yourself</h2><p>Create a new HTML file and adapt the example to a topic you care about. Do not only copy it—change the content and test the result in your browser.</p></section>
+    <section class="check"><h2>Completion checklist</h2><p>Use one main landmark for the primary content; use article for self-contained content; use aside for related supporting content; use header/footer according to their context.</p></section>
+    <section><h2>Common mistakes</h2><p>Using div for every region; nesting main inside article; choosing elements only for their default appearance.</p></section>
+    <nav class="lesson-next"><a href="../practice/README.md">Practice tasks ↗</a><a href="../index.html">Back to curriculum ↑</a></nav>
+  </main>
+  <footer class="lesson-footer">HTML Learning Hub · Learn. Practice. Build.</footer>
+</body>
+</html>

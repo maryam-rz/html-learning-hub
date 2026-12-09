@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Use native constraints and explain what users need to provide.">
+  <title>Form Validation — HTML Learning Hub</title>
+  <link rel="stylesheet" href="../assets/css/lesson.css">
+</head>
+<body>
+  <header class="lesson-header"><a href="../index.html">← HTML Learning Hub</a><span>LESSON / 11</span></header>
+  <main class="lesson-shell">
+    <p class="eyebrow">HTML CURRICULUM</p>
+    <h1>Form Validation</h1>
+    <p class="lead">Use native constraints and explain what users need to provide.</p>
+    <section><h2>Concept</h2><p>HTML constraint validation can catch common input errors before submission. Required, minlength, maxlength, min, max, and pattern can express simple rules.</p></section>
+    <section><h2>Example</h2><pre><code>&lt;form&gt;
+  &lt;label for="username"&gt;Username&lt;/label&gt;
+  &lt;input id="username" name="username" required minlength="3" maxlength="20"&gt;
+  &lt;label for="age"&gt;Age&lt;/label&gt;
+  &lt;input id="age" name="age" type="number" min="13" max="120"&gt;
+  &lt;button type="submit"&gt;Check&lt;/button&gt;
+&lt;/form&gt;</code></pre></section>
+    <section><h2>Try it yourself</h2><p>Create a new HTML file and adapt the example to a topic you care about. Do not only copy it—change the content and test the result in your browser.</p></section>
+    <section class="check"><h2>Completion checklist</h2><p>Use constraints that match real requirements; explain expected formats; do not rely on client-side validation as a security boundary; validate again on the server when data is submitted.</p></section>
+    <section><h2>Common mistakes</h2><p>Setting arbitrary constraints; hiding error information; assuming browser validation replaces server validation.</p></section>
+    <nav class="lesson-next"><a href="../practice/README.md">Practice tasks ↗</a><a href="../index.html">Back to curriculum ↑</a></nav>
+  </main>
+  <footer class="lesson-footer">HTML Learning Hub · Learn. Practice. Build.</footer>
+</body>
+</html>
