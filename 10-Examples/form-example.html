@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>نمونه فرم</title>
+</head>
+<body>
+  <main>
+    <h1>فرم ثبت‌نام تمرینی</h1>
+    <form action="#" method="get">
+      <p>
+        <label for="full-name">نام کامل</label>
+        <input id="full-name" name="fullName" type="text" minlength="2" required>
+      </p>
+      <p>
+        <label for="email">ایمیل</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+      </p>
+      <fieldset>
+        <legend>سطح یادگیری</legend>
+        <label><input type="radio" name="level" value="beginner" required> مبتدی</label>
+        <label><input type="radio" name="level" value="intermediate"> متوسط</label>
+      </fieldset>
+      <p>
+        <label for="goal">هدف تو</label>
+        <select id="goal" name="goal">
+          <option value="portfolio">ساخت نمونه‌کار</option>
+          <option value="study">یادگیری</option>
+          <option value="work">آمادگی برای کار</option>
+        </select>
+      </p>
+      <p>
+        <label><input type="checkbox" name="terms" required> اطلاعات را بررسی کرده‌ام.</label>
+      </p>
+      <button type="submit">ارسال</button>
+      <button type="reset">پاک کردن فرم</button>
+    </form>
+    <p>این فرم فقط برای تمرین است و اطلاعات را به سرور واقعی ارسال نمی‌کند.</p>
+  </main>
+</body>
+</html>
